@@ -4,7 +4,7 @@
 // Incrementing CACHE_VERSION will kick off the install event and force
 // previously cached resources to be updated from the network.
 /** @type {string} */
-const CACHE_VERSION = '1797726789|88678843';
+const CACHE_VERSION = '1797727042|48002909';
 /** @type {string} */
 const CACHE_PREFIX = 'Gladiator: Rise -sw-cache-';
 const CACHE_NAME = CACHE_PREFIX + CACHE_VERSION;
